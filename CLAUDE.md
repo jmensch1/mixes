@@ -8,7 +8,7 @@ where the first mashup began because the robot dances to some of the same songs.
 
     docs/mashup-tool-plan.md     a plan for a script that preps songs for a mashup (not started)
     docs/ableton-and-logic.md    how Ableton and Logic behave, as learnt so far
-    mashups/NAME/                one mashup each:
+    projects/NAME/               one mix or mashup each:
         *.md                     notes: the arrangement, the process that worked, analyses
         ableton/NAME Project/    the Ableton project (the .als in git, its audio not)
         logic/*.logicx           the Logic project (its project data in git, its Media/ not)
@@ -16,8 +16,9 @@ where the first mashup began because the robot dances to some of the same songs.
         audio/stems/             the stems the set uses (not in git)
         scripts/                 one-off analysis and set-building scripts for this mashup
 
-The first mashup is `mashups/billie-jean-riders/`: Billie Jean, Riders on the Storm, Planet Claire and
-Toxic at 117 BPM in E minor. Start with its `process-notes.md`.
+The first mashup is `projects/billie-jean-riders/`: Billie Jean, Riders on the Storm, Planet Claire and
+Toxic at 117 BPM in E minor. Start with its `process-notes.md`. `projects/edm-demo/` is a four-bar
+EDM loop (124 BPM, A minor, MIDI only) that Claude built through AbletonMCP on 2026-11-21 as a first try.
 
 ## Audio is not in git
 
@@ -38,6 +39,10 @@ setting (not stored in the repo; run once per clone):
 - **Claude edits an Ableton set directly only when asked, and only after Jake has saved and quit
   Ableton**, with a copy of the set first in the project's `Backup/` folder. Check the edit (the XML
   parses, the numbers are unique: see docs/ableton-and-logic.md) and ask Jake to open it and check.
+- **AbletonMCP** (a third-party add-on, set up 2026-11-17, telemetry off) lets Claude talk to the open
+  set in Live. Claude uses it to read (tracks, clips, device settings, unsaved changes) and changes
+  the set through it only when Jake asks, after he has saved. It doesn't share anything to the add-on's
+  dataset.
 - Claude can read a saved set and report on it (clips, pitch, detune, warp), and analyse audio
   (timing against a grid, key, tuning) with Python and numpy.
 - Never drag files from `~/src/pi-robots/tracks/` into Logic or Ableton: Logic writes into the files

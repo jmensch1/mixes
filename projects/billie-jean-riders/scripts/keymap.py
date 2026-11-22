@@ -2,7 +2,7 @@
 Krumhansl-Schmuckler over a sliding window, and each bar's strongest bass note."""
 import sys, numpy as np
 from wav import readwav
-S = "/Users/jacobmensch/src/mixes/mashups/billie-jean-riders/audio/stems/"
+S = "/Users/jacobmensch/src/mixes/projects/billie-jean-riders/audio/stems/"
 SR, BAR = 44100, 4 * 60 / 117
 NAMES = "C C# D D# E F F# G G# A A# B".split()
 MAJ = np.array([6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88])

@@ -4,7 +4,7 @@ import gzip, os, re
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SET = os.path.expanduser("~/src/mixes/mashups/billie-jean-riders/ableton/mashup Project/mashup.als")
+SET = os.path.expanduser("~/src/mixes/projects/billie-jean-riders/ableton/mashup Project/mashup.als")
 CUR = open(os.path.join(HERE, "current.xml"), encoding="utf-8").read()
 OLD = open(os.path.join(HERE, "old.xml"), encoding="utf-8").read()
 COLOUR = 23          # Live's palette index: the old set's mashup group colour, unused by the four song groups

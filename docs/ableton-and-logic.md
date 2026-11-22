@@ -12,7 +12,7 @@ Gathered while making the billie-jean / riders mashup (2026-11). Ableton Live 12
 - **Auto-warp is unreliable except on drums**: it read billie-jean's bass as 94 BPM and put its bars
   half a beat early. And one clip's warp markers can't be copied to another, so warping every stem by
   hand doesn't scale. Fix the timing on the whole song before splitting it (see the Logic steps in
-  `mashups/billie-jean-riders/process-notes.md`).
+  `projects/billie-jean-riders/process-notes.md`).
 
 **Clips**
 - Every clip keeps its own settings (Pitch, Detune, warp, gain, key). A copy takes the settings the

@@ -27,3 +27,4 @@ __pycache__/
 
 # Claude Code: this Mac's own permissions
 .claude/settings.local.json
+Icon?

@@ -3,7 +3,7 @@ import numpy as np, json
 from wav import readwav
 SR, BAR = 44100, 4*60/117
 NAMES="C C# D D# E F F# G G# A A# B".split()
-S="/Users/jacobmensch/src/mixes/mashups/billie-jean-riders/audio/stems/"
+S="/Users/jacobmensch/src/mixes/projects/billie-jean-riders/audio/stems/"
 TUNE={"bj":32, "riders":-8}
 
 def chroma(x, cents, shift, lo, hi, N=16384, fund=False):

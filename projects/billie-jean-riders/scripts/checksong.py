@@ -1,6 +1,6 @@
 import sys, numpy as np
 from wav import readwav
-sr=44100; St="/Users/jacobmensch/src/mixes/mashups/billie-jean-riders/audio/stems/"; A="/Users/jacobmensch/src/mixes/mashups/billie-jean-riders/logic/mashup-grid.logicx/Media/Audio Files/"
+sr=44100; St="/Users/jacobmensch/src/mixes/projects/billie-jean-riders/audio/stems/"; A="/Users/jacobmensch/src/mixes/projects/billie-jean-riders/logic/mashup-grid.logicx/Media/Audio Files/"
 song, grid = sys.argv[1], sys.argv[2]
 g=readwav(A+grid); print(song, "grid file", round(len(g)/sr,1), "s, loudest", round(float(np.abs(g).max()),3))
 total=np.zeros(len(g)+sr*10,np.float32)

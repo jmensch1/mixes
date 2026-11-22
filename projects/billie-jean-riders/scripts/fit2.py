@@ -3,7 +3,7 @@ from wav import readwav
 SR, BAR = 44100, 4*60/117
 N="C C# D D# E F F# G G# A A# B".split()
 d=np.load("chroma.npz"); bjO,rP,rB=d["bjO"],d["rP"],d["rB"]
-x=readwav("/Users/jacobmensch/src/mixes/mashups/billie-jean-riders/audio/stems/bj-bass.wav")
+x=readwav("/Users/jacobmensch/src/mixes/projects/billie-jean-riders/audio/stems/bj-bass.wav")
 n=16384; f=np.fft.rfftfreq(n,1/SR); k=(f>38)&(f<180)
 def first(b):
     i=max(0,int(((b-1)*BAR+0.05)*SR)-n//2)

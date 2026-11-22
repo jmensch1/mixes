@@ -6,7 +6,7 @@ f=np.fft.rfftfreq(N,1/SR)
 for song in sys.argv[1:]:
     devs=[]; w=[]
     for p in ["bass","other","vocals","guitar","piano"]:
-        x=readwav(f"/Users/jacobmensch/src/mixes/mashups/billie-jean-riders/audio/stems/{song}-{p}.wav")
+        x=readwav(f"/Users/jacobmensch/src/mixes/projects/billie-jean-riders/audio/stems/{song}-{p}.wav")
         for i in range(SR*20, len(x)-N, SR*2):
             m=np.abs(np.fft.rfft(x[i:i+N]*np.hanning(N)))
             for j in np.argsort(m[(f>60)&(f<1500)])[::-1][:6]+np.argmax(f>60):

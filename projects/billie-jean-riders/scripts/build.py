@@ -6,9 +6,9 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 # old.xml: the first set, unzipped (gunzip -c "~/Music/Ableton/bj-riders-pc Project/bj-riders-pc.als"); not kept here
 OLD = open(os.path.join(HERE, "old.xml"), encoding="utf-8").read()
-PROJECT = os.path.expanduser("~/src/mixes/mashups/billie-jean-riders/ableton/mashup Project")
-STEMS = os.path.expanduser("~/src/mixes/mashups/billie-jean-riders/audio/stems")
-LOGIC_AUDIO = os.path.expanduser("~/src/mixes/mashups/billie-jean-riders/logic/mashup-grid.logicx/Media/Audio Files")
+PROJECT = os.path.expanduser("~/src/mixes/projects/billie-jean-riders/ableton/mashup Project")
+STEMS = os.path.expanduser("~/src/mixes/projects/billie-jean-riders/audio/stems")
+LOGIC_AUDIO = os.path.expanduser("~/src/mixes/projects/billie-jean-riders/logic/mashup-grid.logicx/Media/Audio Files")
 TEMPO = 117.0
 SR = 44100
 

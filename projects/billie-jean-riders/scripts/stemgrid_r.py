@@ -1,11 +1,11 @@
 import numpy as np
 from wav import readwav
-sr=44100; St="/Users/jacobmensch/src/mixes/mashups/billie-jean-riders/audio/stems/"
-g = readwav("/Users/jacobmensch/src/mixes/mashups/billie-jean-riders/logic/mashup-grid.logicx/Media/Audio Files/bj-grid.wav")
+sr=44100; St="/Users/jacobmensch/src/mixes/projects/billie-jean-riders/audio/stems/"
+g = readwav("/Users/jacobmensch/src/mixes/projects/billie-jean-riders/logic/mashup-grid.logicx/Media/Audio Files/riders-grid.wav")
 parts={}
 for p in ["vocals","drums","bass","guitar","piano","other"]:
-    parts[p]=readwav(St+f"bj-{p}.wav"); print(p, round(len(parts[p])/sr,3),"s")
-print("bj-grid", round(len(g)/sr,3),"s")
+    parts[p]=readwav(St+f"riders-{p}.wav"); print(p, round(len(parts[p])/sr,3),"s")
+print("riders-grid", round(len(g)/sr,3),"s")
 total=np.zeros(max(len(v) for v in parts.values())+sr*5,np.float32)
 for v in parts.values(): total[:len(v)]+=v
 seg=slice(sr*60,sr*90); w=sr*2

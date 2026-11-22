@@ -12,9 +12,9 @@ key and tuning and sets the clips to match once told (see "Tuning").
 
 ## Where this comes from
 
-The billie-jean / riders-on-the-storm / planet-claire mashup (mashups/billie-jean-riders/arrangement.md), with toxic
+The billie-jean / riders-on-the-storm / planet-claire mashup (projects/billie-jean-riders/arrangement.md), with toxic
 added, was rebuilt on 2026-11-12, by hand in Logic and then with a set generated for Ableton. The steps
-that worked, and what was measured, are in Jake's notes, `mashups/billie-jean-riders/process-notes.md`. What was
+that worked, and what was measured, are in Jake's notes, `projects/billie-jean-riders/process-notes.md`. What was
 learnt:
 
 - **The timing has to be fixed on the whole song, before or across all its stems at once.** The first
@@ -32,7 +32,7 @@ learnt:
   hi-hat, then the second half of a bar), so "the start of the file" is not "bar 1". The grid has to be
   anchored on the first real downbeat.
 - **Making an Ableton set from a script works.** A set is gzipped XML. The one made on 2026-11-12
-  (`mashups/billie-jean-riders/ableton/mashup Project/mashup.als`) took the old set's tracks as templates. Things learnt
+  (`projects/billie-jean-riders/ableton/mashup Project/mashup.als`) took the old set's tracks as templates. Things learnt
   doing it:
   - A clip's tempo is set by its warp markers: two at the start, 1/32 of a beat apart, make a steady
     clip at that tempo (what Ableton writes itself for an unwarped long clip).
@@ -68,7 +68,7 @@ For each song:
    recording is tuned to A440: billie-jean sits about 32 cents sharp, riders, pc and toxic about 8 flat.
    See "Tuning" below.
 
-Then the set: a folder `mashups/NAME/ableton/NAME Project/` with `Ableton Project Info`, the stems and
+Then the set: a folder `projects/NAME/ableton/NAME Project/` with `Ableton Project Info`, the stems and
 stretched songs in `stems/`, and `NAME.als`:
 
 - the project tempo; each song a group in its own colour, holding the stretched whole song (switched
